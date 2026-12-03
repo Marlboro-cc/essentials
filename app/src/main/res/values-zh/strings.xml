@@ -2021,7 +2021,7 @@
     <string name="watch_call_sync_desc">从手表同步和控制通话</string>
     <string name="perm_files_media_desc">要在 Pixel 搜索结果中搜索并显示照片、视频、音频和文档，Essentials 需要访问文件和媒体的权限。</string>
     <string name="perm_sensitive_notifications_title">读取敏感通知</string>
-    <string name="perm_sensitive_notifications_desc">Android 不会向通知使用权提供一次性验证码。Essentials 需要此权限，才能在灵动岛上显示验证码。</string>
+    <string name="perm_sensitive_notifications_desc">Android 会向有通知使用权的应用隐藏一次性验证码。Essentials 需要此权限，才能在灵动岛上显示验证码。</string>
     <string name="perm_local_network_title">本地网络访问</string>
     <string name="perm_local_network_desc">除非你允许，否则 Android 17 会阻止应用与你的 Wi-Fi 网络上的设备通信。Essentials 需要此权限，才能通过本地网络与你的手表配合使用。</string>
     <string name="island_navigation_hide_while_driving_title">驾驶时隐藏</string>

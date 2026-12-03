@@ -3372,7 +3372,7 @@
     <string name="perm_local_network_desc">除非你允许，否则 Android 17 会阻止应用与你的 Wi-Fi 网络上的设备通信。Essentials 需要此权限，才能通过本地网络与你的手表配合使用。</string>
     <string name="perm_bubbles_title">泡泡框</string>
     <string name="perm_sensitive_notifications_title">读取敏感通知</string>
-    <string name="perm_sensitive_notifications_desc">Android 不会向通知使用权提供一次性验证码。Essentials 需要此权限，才能在灵动岛上显示验证码。</string>
+    <string name="perm_sensitive_notifications_desc">Android 会向有通知使用权的应用隐藏一次性验证码。Essentials 需要此权限，才能在灵动岛上显示验证码。</string>
     <string name="perm_sensitive_notifications_instructions">使用 Shizuku 或 Root 授予，或通过 ADB 运行该命令。</string>
     <string name="perm_bubbles_desc">允许网页预览在其他应用上方的浮动对话气泡中打开</string>
     <string name="perm_bubbles_instructions">在应用通知设置中设置气泡在所有会话中均可出现，或通过Shizuku/Root授权</string>
